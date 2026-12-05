@@ -17,12 +17,14 @@ internal static class FunWithCarType {
 
         Console.WriteLine();
 
-        var chuck = new Car();
-        var mary = new Car("Mary");
-        var daisy = new Car("Dayse", 75);
+        Car[] cars = [
+            new(),
+            new("Mary"),
+            new("Dayse", 75)
+        ];
 
-        chuck.PrintState();
-        mary.PrintState();
-        daisy.PrintState();
+        foreach (Car car in cars) {
+            car.PrintState();
+        }
     }
 }
