@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="HangmanGame/App.axaml" value="HangmanGame/HangmanGame.csproj" />
+        <entry key="HangmanGame/MainWindow.axaml" value="HangmanGame/HangmanGame.csproj" />
+        <entry key="HangmanGame/Styles/AppStyles.axaml" value="HangmanGame/HangmanGame.csproj" />
+      </map>
+    </option>
+  </component>
+</project>
