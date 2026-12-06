@@ -6,6 +6,12 @@
         x:Class="HangmanGame.MainWindow"
         Title="HangmanGame" Width="800" Height="450">
 
-    <Grid Background="{DynamicResource PrimaryBackground}"></Grid>
+    <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="200, *" ShowGridLines="True">
+        <Border Grid.Column="0" Padding="20">
+            <Grid RowDefinitions="*, Auto">
+                <StackPanel Grid.Row="0"></StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
 
 </Window>
