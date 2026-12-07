@@ -5,6 +5,7 @@
       <map>
         <entry key="HangmanGame/App.axaml" value="HangmanGame/HangmanGame.csproj" />
         <entry key="HangmanGame/MainWindow.axaml" value="HangmanGame/HangmanGame.csproj" />
+        <entry key="HangmanGame/Styles/AppDefaultStyles.axaml" value="HangmanGame/HangmanGame.csproj" />
         <entry key="HangmanGame/Styles/AppStyles.axaml" value="HangmanGame/HangmanGame.csproj" />
       </map>
     </option>
