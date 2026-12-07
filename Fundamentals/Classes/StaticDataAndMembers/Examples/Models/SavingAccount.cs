@@ -2,14 +2,14 @@ namespace StaticDataAndMembers.Examples.Models;
 
 internal class SavingAccount {
     // Static data
-    private static double CurrentInterestRate;
+    private static double _currentInterestRate;
 
     // Instance-level data
     public double CurrentBalance;
 
     // Static constructor -> Runs only once
     static SavingAccount() {
-        CurrentInterestRate = 0.04;
+        _currentInterestRate = 0.04;
     }
 
     public SavingAccount(double balance) {
@@ -17,15 +17,15 @@ internal class SavingAccount {
     }
 
     public static void SetInterestRate(double newRate) {
-        CurrentInterestRate = newRate;
+        _currentInterestRate = newRate;
     }
 
     public static double GetInterestRate() {
-        return CurrentInterestRate;
+        return _currentInterestRate;
     }
 
     public override string ToString() {
         return
-            $"Saving Account [{nameof(CurrentBalance)} = {CurrentBalance}, {nameof(CurrentInterestRate)} = {CurrentInterestRate}]";
+            $"Saving Account [{nameof(CurrentBalance)} = {CurrentBalance}, {nameof(_currentInterestRate)} = {_currentInterestRate}]";
     }
 }
