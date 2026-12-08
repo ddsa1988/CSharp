@@ -12,15 +12,47 @@
                 <StackPanel Grid.Row="0">
                     <Image Source="{SvgImage ./Assets/Images/logo.svg}" />
 
-                    <Button Content="Home" Classes="sidebar-menu-button"></Button>
-                    <Button Content="Process" Classes="sidebar-menu-button"></Button>
-                    <Button Content="Actions" Classes="sidebar-menu-button"></Button>
-                    <Button Content="Macros" Classes="sidebar-menu-button"></Button>
-                    <Button Content="Reporter" Classes="sidebar-menu-button"></Button>
-                    <Button Content="History" Classes="sidebar-menu-button"></Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xe2c2;" />
+                            <Label Content="Home" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xe346;" />
+                            <Label Content="Process" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xe7f2;" />
+                            <Label Content="Actions" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xe3ee;" />
+                            <Label Content="Macros" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xeb7a;" />
+                            <Label Content="Report" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xe03a;" />
+                            <Label Content="History" />
+                        </StackPanel>
+                    </Button>
                 </StackPanel>
 
-                <Button Grid.Row="1" Content="Settings"></Button>
+                <Button Grid.Row="1">
+                    <Label Classes="icon" Content="&#xe272;" />
+                </Button>
             </Grid>
         </Border>
     </Grid>

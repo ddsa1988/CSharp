@@ -26,4 +26,13 @@
         <Setter Property="Foreground" Value="{DynamicResource PrimaryHoverForeground}" />
     </Style>
 
+    <Style Selector="Button.sidebar-menu-button Label">
+        <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}" />
+    </Style>
+
+    <Style Selector="Label.icon">
+        <Setter Property="FontFamily" Value="{DynamicResource PhosphorFill}" />
+        <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}" />
+    </Style>
+
 </Styles>
