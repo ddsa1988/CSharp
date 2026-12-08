@@ -8,7 +8,7 @@
 
     <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="200, *" ShowGridLines="True">
         <Border Grid.Column="0" Background="{DynamicResource PrimaryBackgroundGradient}" Padding="20">
-            <Grid RowDefinitions="*, Auto">
+            <Grid RowDefinitions="*, Auto" ShowGridLines="True">
                 <StackPanel Grid.Row="0">
                     <Image Source="{SvgImage ./Assets/Images/logo.svg}" />
 
