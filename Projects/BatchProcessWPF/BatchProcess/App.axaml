@@ -1,0 +1,23 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="BatchProcess.App"
+             RequestedThemeVariant="Default">
+    <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
+
+    <Application.Styles>
+        <Fluent2Theme />
+        <StyleInclude Source="./Styles/AppDefaultStyles.axaml" />
+    </Application.Styles>
+
+    <Application.Resources>
+        <LinearGradientBrush x:Key="PrimaryBackgroundGradient" StartPoint="0%,0%" EndPoint="100%,0%">
+            <GradientStop Offset="0" Color="#111214" />
+            <GradientStop Offset="1" Color="#151e3e" />
+        </LinearGradientBrush>
+
+        <SolidColorBrush x:Key="PrimaryBackground" Color="#141720" />
+        <SolidColorBrush x:Key="PrimaryForeground" Color="#cfcfcf" />
+        <SolidColorBrush x:Key="PrimaryHoverBackground" Color="#333b5a" />
+        <SolidColorBrush x:Key="PrimaryHoverForeground" Color="White" />
+    </Application.Resources>
+</Application>

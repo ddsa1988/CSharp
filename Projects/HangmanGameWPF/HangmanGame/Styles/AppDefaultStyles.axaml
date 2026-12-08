@@ -18,7 +18,7 @@
         <Setter Property="Foreground" Value="{DynamicResource PrimaryHoverForeground}" />
     </Style>
 
-    <Style Selector="Button.side-menu-button">
+    <Style Selector="Button.sidebar-menu-button">
         <Setter Property="HorizontalAlignment" Value="Stretch" />
     </Style>
 </Styles>
