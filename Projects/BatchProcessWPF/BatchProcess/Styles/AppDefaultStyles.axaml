@@ -30,7 +30,15 @@
         <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}" />
     </Style>
 
-    <Style Selector="Label.icon">
+    <Style Selector="Button.transparent">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
+
+    <Style Selector="Button.transparent:pointerover /template/ ContentPresenter">
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
+
+    <Style Selector="Label.icon, Label.icon-only">
         <Setter Property="FontFamily" Value="{DynamicResource PhosphorFill}" />
         <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}" />
     </Style>
