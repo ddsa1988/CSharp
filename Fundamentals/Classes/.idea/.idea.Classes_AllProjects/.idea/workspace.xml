@@ -17,21 +17,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="91204364-2ed0-494e-b543-0b6f78b04a65" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.ClassesAllProjects/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.ClassesAllProjects/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.ClassesAllProjects/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.ClassesAllProjects/.idea/indexLayout.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.ClassesAllProjects/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/.name" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/indexLayout.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Classes_AllProjects.slnx" beforeDir="false" afterPath="$PROJECT_DIR$/Classes_AllProjects.slnx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Encapsulation/Examples/Models/EmployeePayTypeEnum.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Encapsulation/Examples/Models/EmployeePayTypeEnum.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Encapsulation/Examples/Models/EmployeeWithGettersAndSetters.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Encapsulation/Examples/Models/EmployeeWithGettersAndSetters.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Encapsulation/Examples/Models/EmployeeWithProperties.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Encapsulation/Examples/Models/EmployeeWithProperties.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Encapsulation/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Encapsulation/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Classes_AllProjects/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.0167344900325837E-32" />
-      <entry key="MS500" value="6.900242074177103E-7" />
-      <entry key="S2" value="0.05427813265798583" />
-      <entry key="S5" value="0.806145301768968" />
-      <entry key="S10" value="2.81742596122587" />
-      <entry key="S30" value="13.10404515400407" />
-      <entry key="S60" value="27.06699694066073" />
-      <entry key="M2" value="47.66949592592004" />
-      <entry key="M5" value="98.94307115310043" />
-      <entry key="M10" value="166.03444229187554" />
-      <entry key="M15" value="210.61800677902662" />
-      <entry key="M30" value="281.9502467264113" />
-      <entry key="H1" value="347.0484349158655" />
-      <entry key="H2" value="427.0777367970913" />
-      <entry key="H4" value="541.1168598392433" />
-      <entry key="D1" value="784.5661053676565" />
-      <entry key="W1" value="855.0453710183054" />
+      <entry key="MS100" value="1.3473556557698847E-26" />
+      <entry key="MS500" value="7.1487524848833995E-6" />
+      <entry key="S2" value="0.0940538447959097" />
+      <entry key="S5" value="0.7596946136878141" />
+      <entry key="S10" value="1.9756346163897913" />
+      <entry key="S30" value="9.713884096759669" />
+      <entry key="S60" value="22.930418714713895" />
+      <entry key="M2" value="44.074914724302836" />
+      <entry key="M5" value="96.30840621139363" />
+      <entry key="M10" value="164.26276487729262" />
+      <entry key="M15" value="209.56967941075538" />
+      <entry key="M30" value="282.23151444911434" />
+      <entry key="H1" value="348.37255139974224" />
+      <entry key="H2" value="429.04600719208196" />
+      <entry key="H4" value="543.4632495015428" />
+      <entry key="D1" value="787.4081919849887" />
+      <entry key="W1" value="858.0207864849406" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000477478423" />
-      <entry key="MS500" value="1.0376659160774806" />
-      <entry key="S2" value="1.7796985450408656" />
-      <entry key="S5" value="2.926150394923794" />
-      <entry key="S10" value="4.206072419153298" />
-      <entry key="S30" value="7.835439262471375" />
-      <entry key="S60" value="12.018260038318799" />
-      <entry key="M2" value="18.62111545008105" />
-      <entry key="M5" value="33.779939468042976" />
-      <entry key="M10" value="49.943324320110875" />
-      <entry key="M15" value="59.5681026976092" />
-      <entry key="M30" value="74.3226118822515" />
-      <entry key="H1" value="89.06660817793059" />
-      <entry key="H2" value="113.6068693732361" />
-      <entry key="H4" value="154.92346796036622" />
-      <entry key="D1" value="246.5540529894092" />
-      <entry key="W1" value="273.12117188189745" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000341390947" />
+      <entry key="S2" value="1.0138946756080267" />
+      <entry key="S5" value="1.2699801036736484" />
+      <entry key="S10" value="2.164174400896286" />
+      <entry key="S30" value="6.143063140112999" />
+      <entry key="S60" value="10.86463201884583" />
+      <entry key="M2" value="18.043284877965284" />
+      <entry key="M5" value="33.851938604570286" />
+      <entry key="M10" value="50.50439488549472" />
+      <entry key="M15" value="60.42029803153773" />
+      <entry key="M30" value="75.6042995185829" />
+      <entry key="H1" value="90.63564177224022" />
+      <entry key="H2" value="115.33201296761935" />
+      <entry key="H4" value="156.7361640995928" />
+      <entry key="D1" value="248.50440589849413" />
+      <entry key="W1" value="275.11331605880366" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.1737102547810394E-5" />
-      <entry key="MS500" value="0.14125838062985274" />
-      <entry key="S2" value="1.2820426382000725" />
-      <entry key="S5" value="3.3779933139934384" />
-      <entry key="S10" value="6.746179734756163" />
-      <entry key="S30" value="20.70083577421527" />
-      <entry key="S60" value="38.87880926930158" />
-      <entry key="M2" value="66.11963437649133" />
-      <entry key="M5" value="132.5896016934614" />
-      <entry key="M10" value="215.8762284182903" />
-      <entry key="M15" value="270.10470187970765" />
-      <entry key="M30" value="356.22176827352575" />
-      <entry key="H1" value="436.0843648651292" />
-      <entry key="H2" value="540.6645673504865" />
-      <entry key="H4" value="696.0259764150716" />
-      <entry key="D1" value="1031.1160831823738" />
-      <entry key="W1" value="1128.165889622483" />
+      <entry key="MS100" value="0.0027430563979257755" />
+      <entry key="MS500" value="0.3073668203368985" />
+      <entry key="S2" value="0.8495924477287689" />
+      <entry key="S5" value="1.8919332449513242" />
+      <entry key="S10" value="4.015142386407245" />
+      <entry key="S30" value="15.692623913851879" />
+      <entry key="S60" value="33.624290597059236" />
+      <entry key="M2" value="61.961906478044234" />
+      <entry key="M5" value="130.0310337514081" />
+      <entry key="M10" value="214.66680454467166" />
+      <entry key="M15" value="269.9089806302627" />
+      <entry key="M30" value="357.7846404619337" />
+      <entry key="H1" value="438.97737541487714" />
+      <entry key="H2" value="544.3578859573533" />
+      <entry key="H4" value="700.1850076660189" />
+      <entry key="D1" value="1035.9085115506375" />
+      <entry key="W1" value="1133.1334475736999" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -122,28 +109,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    ".NET Project.Encapsulation.executor": "Run",
-    ".NET Project.RecordType.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "rider.code.cleanup.on.save": "true",
-    "rider.code.cleanup.on.save.profile": "Built-in: Reformat Code",
-    "settings.editor.selected.configurable": "actions.on.save"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;.NET Project.Encapsulation.executor&quot;: &quot;Run&quot;,
+    &quot;.NET Project.RecordType.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;rider.code.cleanup.on.save&quot;: &quot;true&quot;,
+    &quot;rider.code.cleanup.on.save.profile&quot;: &quot;Built-in: Reformat Code&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;actions.on.save&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected=".NET Project.RecordType">
     <configuration name="Encapsulation" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="" />
