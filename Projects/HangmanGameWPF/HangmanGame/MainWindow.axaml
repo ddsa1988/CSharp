@@ -12,11 +12,22 @@
                 <StackPanel Grid.Row="0">
                     <Image Source="{SvgImage ./Assets/Images/logo.svg}" />
 
-                    <Button Content="Home" Classes="sidebar-menu-button" />
-                    <Button Content="Game" Classes="sidebar-menu-button" />
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xE2C2;" />
+                            <Label Content="Home" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xE26E;" />
+                            <Label Content="Game" />
+                        </StackPanel>
+                    </Button>
                 </StackPanel>
-
-                <Button Grid.Row="1" Content="Settings" />
+                <Button Grid.Row="1" Classes="transparent">
+                    <Label Classes="icon-only" Content="&#xE270;" />
+                </Button>
             </Grid>
         </Border>
     </Grid>
