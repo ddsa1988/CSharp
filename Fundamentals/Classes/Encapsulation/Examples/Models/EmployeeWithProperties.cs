@@ -52,12 +52,12 @@ internal class EmployeeWithProperties {
     }
 
     // Methods
-    public void GiveBonus(double bonus) {
-        if (bonus < 0) {
-            throw new ArgumentOutOfRangeException(nameof(bonus), "Bonus must be greater than zero.");
+    public void GiveBonus(double amount) {
+        if (amount < 0) {
+            throw new ArgumentOutOfRangeException(nameof(amount), "Bonus must be greater than zero.");
         }
 
-        Salary += bonus;
+        Salary += amount;
     }
 
     public override string ToString() {

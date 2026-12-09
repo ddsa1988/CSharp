@@ -1,3 +1,7 @@
 ﻿namespace Encapsulation.Examples.Models;
 
-internal enum EmployeePayTypeEnum { }
+internal enum EmployeePayTypeEnum {
+    Hourly,
+    Salaried,
+    Commission
+}

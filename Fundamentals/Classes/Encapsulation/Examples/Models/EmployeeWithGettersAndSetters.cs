@@ -48,12 +48,12 @@ internal class EmployeeWithGettersAndSetters {
     }
 
     // Methods
-    public void GiveBonus(double bonus) {
-        if (bonus < 0) {
-            throw new ArgumentOutOfRangeException(nameof(bonus), "Bonus must be greater than zero.");
+    public void GiveBonus(double amount) {
+        if (amount < 0) {
+            throw new ArgumentOutOfRangeException(nameof(amount), "Bonus must be greater than zero.");
         }
 
-        _salary += bonus;
+        _salary += amount;
     }
 
     public override string ToString() {
