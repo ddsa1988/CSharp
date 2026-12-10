@@ -1,10 +1,11 @@
 using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
+using HangmanGame.Views;
 
 namespace HangmanGame;
 
-public partial class App : Application {
+internal partial class App : Application {
     public override void Initialize() {
         AvaloniaXamlLoader.Load(this);
     }

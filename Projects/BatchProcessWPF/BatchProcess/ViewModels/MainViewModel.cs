@@ -2,6 +2,6 @@ using CommunityToolkit.Mvvm.ComponentModel;
 
 namespace BatchProcess.ViewModels;
 
-public partial class MainViewModel : ViewModelBase {
-    [ObservableProperty] private string _test = "Hello";
+internal partial class MainViewModel : ViewModelBase {
+    [ObservableProperty] public partial string Test { get; set; } = "Hello";
 }

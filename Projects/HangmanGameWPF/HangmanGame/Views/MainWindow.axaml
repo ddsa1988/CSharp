@@ -1,0 +1,35 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1024" d:DesignHeight="600"
+        x:Class="HangmanGame.Views.MainWindow"
+        Title="HangmanGame" Width="1024" Height="600">
+
+    <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="200, *" ShowGridLines="True">
+        <Border Grid.Column="0" Background="{DynamicResource PrimaryBackgroundGradient}" Padding="20">
+            <Grid RowDefinitions="*, Auto" ShowGridLines="True">
+                <StackPanel Grid.Row="0">
+                    <Image Source="{SvgImage ../Assets/Images/logo.svg}" />
+
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xE2C2;" />
+                            <Label Content="Home" />
+                        </StackPanel>
+                    </Button>
+                    <Button Classes="sidebar-menu-button">
+                        <StackPanel Orientation="Horizontal">
+                            <Label Classes="icon" Content="&#xE26E;" />
+                            <Label Content="Game" />
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+                <Button Grid.Row="1" Classes="transparent">
+                    <Label Classes="icon-only" Content="&#xE270;" />
+                </Button>
+            </Grid>
+        </Border>
+    </Grid>
+
+</Window>

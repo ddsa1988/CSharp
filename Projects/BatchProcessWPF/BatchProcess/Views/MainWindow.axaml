@@ -8,7 +8,7 @@
         x:DataType="vm:MainViewModel"
         Title="BatchProcess" Width="1024" Height="600">
 
-    <!-- Update the design view model -->
+    <!-- This only sets the DataContext for the previewer in an IDE -->
     <Design.DataContext>
         <vm:MainViewModel />
     </Design.DataContext>
