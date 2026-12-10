@@ -6,6 +6,7 @@
         <entry key="BatchProcess/App.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/MainWindow.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Styles/AppDefaultStyles.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/MainWindow.axaml" value="BatchProcess/BatchProcess.csproj" />
       </map>
     </option>
   </component>

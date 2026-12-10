@@ -3,14 +3,21 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="1024" d:DesignHeight="600"
-        x:Class="BatchProcess.MainWindow"
+        x:Class="BatchProcess.Views.MainWindow"
+        xmlns:vm="clr-namespace:BatchProcess.ViewModels"
+        x:DataType="vm:MainViewModel"
         Title="BatchProcess" Width="1024" Height="600">
+
+    <!-- Update the design view model -->
+    <Design.DataContext>
+        <vm:MainViewModel />
+    </Design.DataContext>
 
     <Grid ColumnDefinitions="200, *" Background="{DynamicResource PrimaryBackground}" ShowGridLines="True">
         <Border Grid.Column="0" Background="{DynamicResource PrimaryBackgroundGradient}" Padding="20">
             <Grid RowDefinitions="*, Auto" ShowGridLines="True">
                 <StackPanel Grid.Row="0">
-                    <Image Source="{SvgImage ./Assets/Images/logo.svg}" />
+                    <Image Source="{SvgImage ../Assets/Images/logo.svg}" />
 
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
