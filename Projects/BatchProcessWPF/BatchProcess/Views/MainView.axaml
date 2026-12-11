@@ -22,37 +22,37 @@
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe2c2;" />
-                            <Label Content="Home" />
+                            <Label Classes="sidebar-menu-content" Content="Home" />
                         </StackPanel>
                     </Button>
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe346;" />
-                            <Label Content="Process" />
+                            <Label Classes="sidebar-menu-content" Content="Process" />
                         </StackPanel>
                     </Button>
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe7f2;" />
-                            <Label Content="Actions" />
+                            <Label Classes="sidebar-menu-content" Content="Actions" />
                         </StackPanel>
                     </Button>
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe3ee;" />
-                            <Label Content="Macros" />
+                            <Label Classes="sidebar-menu-content" Content="Macros" />
                         </StackPanel>
                     </Button>
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xeb7a;" />
-                            <Label Content="Report" />
+                            <Label Classes="sidebar-menu-content" Content="Report" />
                         </StackPanel>
                     </Button>
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe03a;" />
-                            <Label Content="History" />
+                            <Label Classes="sidebar-menu-content" Content="History" />
                         </StackPanel>
                     </Button>
                 </StackPanel>
@@ -62,5 +62,9 @@
                 </Button>
             </Grid>
         </Border>
+        <StackPanel Grid.Column="1">
+            <Button Content="Expand" Click="Expand" />
+            <Button Content="Collapse" Click="Collapse" />
+        </StackPanel>
     </Grid>
 </Window>
