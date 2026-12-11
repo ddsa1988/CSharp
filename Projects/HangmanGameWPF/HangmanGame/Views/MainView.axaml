@@ -3,7 +3,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="1024" d:DesignHeight="600"
-        x:Class="HangmanGame.Views.MainWindow"
+        x:Class="HangmanGame.Views.MainView"
         Title="HangmanGame" Width="1024" Height="600">
 
     <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="200, *" ShowGridLines="True">
