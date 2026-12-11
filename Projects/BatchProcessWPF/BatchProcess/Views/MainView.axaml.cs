@@ -11,7 +11,6 @@ internal partial class MainView : Window {
         InitializeComponent();
     }
 
-
     private void Expand(object? sender, RoutedEventArgs e) {
         SetSidebarCollapsed(false);
     }
@@ -22,7 +21,7 @@ internal partial class MainView : Window {
 
     private void SetSidebarCollapsed(bool collapsed) {
         IEnumerable<Label> labels = this.GetVisualDescendants().OfType<Label>()
-            .Where(x => x.Classes.Contains("sidebar-menu-content"));
+            .Where(label => label.Classes.Contains("sidebar-menu-content"));
 
         foreach (Label label in labels) {
             if (collapsed) {
