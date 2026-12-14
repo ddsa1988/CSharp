@@ -13,7 +13,11 @@ internal partial class MainView : Window {
     }
 
     private void SidebarMenuImage_OnClick(object? sender, PointerPressedEventArgs e) {
+        const string labelClassName = "sidebar-menu-content";
+        const string classNameCollapsed = "collapsed";
         const int doubleClick = 2;
+        const int imageWidthExpanded = 200;
+        const int imageWidthCollapsed = 40;
 
         if (e.ClickCount != doubleClick) return;
 
@@ -21,21 +25,19 @@ internal partial class MainView : Window {
 
         mainViewModel.SidebarMenuResizeCommand.Execute(null);
 
-        const string labelClassName = "sidebar-menu-content";
-
-        IEnumerable<Label> labels = this.GetVisualDescendants().OfType<Label>()
+        IEnumerable<Label> labels = SidebarMenu.GetVisualDescendants().OfType<Label>()
             .Where(label => label.Classes.Contains(labelClassName));
 
         foreach (Label label in labels) {
             if (mainViewModel.IsSidebarMenuExpanded) {
-                label.Classes.Remove("collapsed");
+                label.Classes.Remove(classNameCollapsed);
             } else {
-                label.Classes.Add("collapsed");
+                label.Classes.Add(classNameCollapsed);
             }
         }
 
         if (sender is not Image image) return;
 
-        image.Width = mainViewModel.IsSidebarMenuExpanded ? 200 : 40;
+        image.Width = mainViewModel.IsSidebarMenuExpanded ? imageWidthExpanded : imageWidthCollapsed;
     }
 }

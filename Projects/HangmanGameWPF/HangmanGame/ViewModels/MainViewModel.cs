@@ -5,10 +5,13 @@ using CommunityToolkit.Mvvm.Input;
 namespace HangmanGame.ViewModels;
 
 internal partial class MainViewModel : ViewModelBase {
-    [ObservableProperty] private bool _isSidebarMenuExpanded = true;
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
+    public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
     public SvgImage SidebarMenuImage => new SvgImage() {
-        Source = SvgSource.Load($"avares://{nameof(HangmanGame)}/Assets/Images/logo.svg")
+        Source = SvgSource.Load(
+            $"avares://{nameof(HangmanGame)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg")
     };
 
     [RelayCommand]

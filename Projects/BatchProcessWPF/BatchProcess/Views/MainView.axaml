@@ -16,7 +16,7 @@
     <Grid ColumnDefinitions="Auto, *" Background="{DynamicResource PrimaryBackground}" ShowGridLines="True">
         <Border Grid.Column="0" Background="{DynamicResource PrimaryBackgroundGradient}" Padding="20">
             <Grid RowDefinitions="*, Auto" ShowGridLines="True">
-                <StackPanel Grid.Row="0" Classes="sidebar-menu">
+                <StackPanel Grid.Row="0" Name="SidebarMenu" Classes="sidebar-menu">
                     <Image Source="{Binding SidebarMenuImage}" Width="200"
                            PointerPressed="SidebarMenuImage_OnClick" />
 

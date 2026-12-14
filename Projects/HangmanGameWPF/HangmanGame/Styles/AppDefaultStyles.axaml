@@ -40,7 +40,7 @@
         <Setter Property="Background" Value="{DynamicResource PrimaryHoverBackground}" />
         <Setter Property="Foreground" Value="{DynamicResource PrimaryHoverForeground}" />
         <Setter Property="RenderTransform" Value="scale(1.1)" />
-        <Setter Property="CornerRadius" Value="15" />
+        <!-- <Setter Property="CornerRadius" Value="15" /> -->
     </Style>
 
     <Style Selector="Button.transparent">
@@ -57,5 +57,12 @@
         <Setter Property="VerticalAlignment" Value="Center" />
     </Style>
 
+    <Style Selector="Label.sidebar-menu-content">
+        <Setter Property="IsVisible" Value="True" />
+    </Style>
+
+    <Style Selector="Label.sidebar-menu-content.collapsed">
+        <Setter Property="IsVisible" Value="False" />
+    </Style>
 
 </Styles>
