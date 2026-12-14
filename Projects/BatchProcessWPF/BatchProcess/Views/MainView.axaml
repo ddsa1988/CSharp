@@ -16,8 +16,9 @@
     <Grid ColumnDefinitions="Auto, *" Background="{DynamicResource PrimaryBackground}" ShowGridLines="True">
         <Border Grid.Column="0" Background="{DynamicResource PrimaryBackgroundGradient}" Padding="20">
             <Grid RowDefinitions="*, Auto" ShowGridLines="True">
-                <StackPanel Grid.Row="0">
-                    <Image Source="{SvgImage ../Assets/Images/logo.svg}" Width="200" />
+                <StackPanel Grid.Row="0" Classes="sidebar-menu">
+                    <Image Source="{Binding SidebarMenuImage}" Width="200"
+                           PointerPressed="SidebarMenuImage_OnClick" />
 
                     <Button Classes="sidebar-menu-button">
                         <StackPanel Orientation="Horizontal">
@@ -62,9 +63,5 @@
                 </Button>
             </Grid>
         </Border>
-        <StackPanel Grid.Column="1">
-            <Button Content="Expand" Click="Expand" />
-            <Button Content="Collapse" Click="Collapse" />
-        </StackPanel>
     </Grid>
 </Window>
