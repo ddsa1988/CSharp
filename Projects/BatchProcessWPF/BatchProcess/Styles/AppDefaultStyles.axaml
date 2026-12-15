@@ -9,6 +9,8 @@
     <!-- Add Styles Here -->
     <Style Selector="Window">
         <!-- <Setter Property="FontFamily" Value="{DynamicResource AkkoProRegular}" /> -->
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="Padding" Value="0" />
     </Style>
 
     <Style Selector="StackPanel.sidebar-menu">

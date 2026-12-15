@@ -3,7 +3,10 @@
   <component name="AvaloniaProject">
     <option name="projectPerEditor">
       <map>
+        <entry key="TemperatureConverter/App.axaml" value="TemperatureConverter/TemperatureConverter.csproj" />
         <entry key="TemperatureConverter/MainWindow.axaml" value="TemperatureConverter/TemperatureConverter.csproj" />
+        <entry key="TemperatureConverter/Styles/AppDefaultStyles.axaml" value="TemperatureConverter/TemperatureConverter.csproj" />
+        <entry key="TemperatureConverter/Views/MainView.axaml" value="TemperatureConverter/TemperatureConverter.csproj" />
       </map>
     </option>
   </component>
