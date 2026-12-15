@@ -9,8 +9,9 @@
     <Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto" ColumnDefinitions="*,*" ShowGridLines="True"
           Background="{DynamicResource PrimaryDarkGradient}">
 
-        <Image Grid.Row="0" Grid.Column="0" Source="{SvgImage  ./Assets/Images/avalonia-logo-light.svg}" />
-        <TextBlock Grid.Row="1" Grid.Column="0" Text="Temperature Converter" />
+        <Image Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+               Source="{SvgImage  ../Assets/Images/avalonia-logo-light.svg}" />
+        <TextBlock Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Text="Temperature Converter" />
 
         <Label Grid.Row="2" Grid.Column="0" Content="Celsius" />
         <TextBox Grid.Row="2" Grid.Column="1" />

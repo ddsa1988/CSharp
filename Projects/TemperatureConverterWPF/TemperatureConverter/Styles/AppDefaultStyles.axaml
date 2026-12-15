@@ -10,6 +10,7 @@
     <Style Selector="Window">
         <Setter Property="Margin" Value="0" />
         <Setter Property="Padding" Value="0" />
+        <Setter Property="FontFamily" Value="{DynamicResource Montserrat}" />
     </Style>
 
     <Style Selector="Label">

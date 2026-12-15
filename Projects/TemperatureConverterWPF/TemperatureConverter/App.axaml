@@ -10,7 +10,6 @@
     </Application.Styles>
 
     <Application.Resources>
-
         <SolidColorBrush x:Key="PrimaryDarkColor" Color="#05051E" />
         <SolidColorBrush x:Key="SecondaryDarColor" Color="#22284A" />
         <SolidColorBrush x:Key="PrimaryNeutralColor" Color="#F3F1F0" />
@@ -20,6 +19,8 @@
             <GradientStop Color="#05051E" Offset="0.0" />
             <GradientStop Color="#22284A" Offset="1.0" />
         </LinearGradientBrush>
+
+        <FontFamily x:Key="Montserrat">./Assets/Fonts/Montserrat-Regular.ttf#Montserrat</FontFamily>
 
     </Application.Resources>
 
