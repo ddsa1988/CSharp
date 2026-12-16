@@ -10,10 +10,19 @@ internal partial class MainViewModel : ViewModelBase {
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
+    [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
+
+    private readonly HomePageViewModel _homePage = new();
+    private readonly ProcessPageViewModel _processPage = new();
+
     public SvgImage SidebarMenuImage => new SvgImage() {
         Source = SvgSource.Load(
             $"avares://{nameof(BatchProcess)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg"),
     };
+
+    public MainViewModel() {
+        CurrentPage = _homePage;
+    }
 
     [RelayCommand]
     private void SidebarMenuResize() {

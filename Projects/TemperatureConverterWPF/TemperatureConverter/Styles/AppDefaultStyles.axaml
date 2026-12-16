@@ -43,10 +43,14 @@
         <Setter Property="Margin" Value="5 0 0 0" />
     </Style>
 
-    <Style Selector="TextBox.data">
+    <Style Selector="TextBox.data-input, TextBox.data-output">
         <Setter Property="Margin" Value="5" />
         <Setter Property="HorizontalContentAlignment" Value="Center" />
         <Setter Property="FontWeight" Value="Bold" />
+    </Style>
+
+    <Style Selector="TextBox.data-output">
+        <Setter Property="IsEnabled" Value="False" />
     </Style>
 
     <Style Selector="Button.btn-calculate">

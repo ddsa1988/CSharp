@@ -14,10 +14,10 @@
         <TextBlock Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Text="Temperature Converter" Classes="main-title" />
 
         <Label Grid.Row="2" Grid.Column="0" Content="Celsius" Classes="sub-title" />
-        <TextBox Grid.Row="2" Grid.Column="1" Classes="data" />
+        <TextBox Grid.Row="2" Grid.Column="1" Classes="data-input" />
 
         <Label Grid.Row="3" Grid.Column="0" Content="Fahrenheit" Classes="sub-title" />
-        <TextBox Grid.Row="3" Grid.Column="1" Classes="data" />
+        <TextBox Grid.Row="3" Grid.Column="1" Classes="data-output" />
 
         <Button Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Content="Calculate" Classes="btn-calculate" />
 

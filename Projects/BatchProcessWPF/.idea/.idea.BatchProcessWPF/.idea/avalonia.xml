@@ -6,8 +6,13 @@
         <entry key="BatchProcess/App.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/MainWindow.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Styles/AppDefaultStyles.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/HomePageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/HomeView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/MainView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/MainWindow.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/HomePageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/ProcessPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/ProcessPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
       </map>
     </option>
   </component>
