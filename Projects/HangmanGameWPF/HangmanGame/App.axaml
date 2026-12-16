@@ -1,5 +1,6 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:HangmanGame"
              x:Class="HangmanGame.App"
              RequestedThemeVariant="Default">
     <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
@@ -8,6 +9,10 @@
         <Fluent2Theme />
         <StyleInclude Source="./Styles/AppDefaultStyles.axaml" />
     </Application.Styles>
+
+    <Application.DataContext>
+        <local:ViewLocator />
+    </Application.DataContext>
 
     <Application.Resources>
         <LinearGradientBrush x:Key="PrimaryBackgroundGradient" StartPoint="0%, 0%" EndPoint="100%, 0%">
