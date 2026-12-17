@@ -14,24 +14,26 @@
                 <StackPanel Grid.Row="0" Name="SidebarMenu" Classes="sidebar-menu">
                     <Image Source="{Binding SidebarMenuImage}" Width="200" PointerPressed="SidebarMenuImage_OnClick" />
 
-                    <Button Classes="sidebar-menu-button">
+                    <Button Classes="sidebar-menu-button" Command="{Binding GoToHomePageCommand}">
                         <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xE2C2;" />
+                            <Label Classes="icon" Content="&#xe2c2;" />
                             <Label Classes="sidebar-menu-content" Content="Home" />
                         </StackPanel>
                     </Button>
-                    <Button Classes="sidebar-menu-button">
+                    <Button Classes="sidebar-menu-button" Command="{Binding GoToGamePageCommand}">
                         <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xE26E;" />
+                            <Label Classes="icon" Content="&#xe26e;" />
                             <Label Classes="sidebar-menu-content" Content="Game" />
                         </StackPanel>
                     </Button>
                 </StackPanel>
                 <Button Grid.Row="1" Classes="transparent">
-                    <Label Classes="icon-only" Content="&#xE270;" />
+                    <Label Classes="icon-only" Content="&#xe270;" />
                 </Button>
             </Grid>
         </Border>
+
+        <ContentControl Grid.Column="1" Content="{Binding CurrentPage}" />
     </Grid>
 
 </Window>

@@ -6,14 +6,14 @@ using SvgImage = Avalonia.Svg.Skia.SvgImage;
 namespace BatchProcess.ViewModels;
 
 internal partial class MainViewModel : ViewModelBase {
+    private readonly HomePageViewModel _homePage = new();
+    private readonly ProcessPageViewModel _processPage = new();
+
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
     [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
-
-    private readonly HomePageViewModel _homePage = new();
-    private readonly ProcessPageViewModel _processPage = new();
 
     public SvgImage SidebarMenuImage => new SvgImage() {
         Source = SvgSource.Load(
@@ -21,7 +21,7 @@ internal partial class MainViewModel : ViewModelBase {
     };
 
     public MainViewModel() {
-        CurrentPage = _homePage;
+        GoToHomePage();
     }
 
     [RelayCommand]

@@ -11,14 +11,14 @@ internal class ViewLocator : IDataTemplate {
 
         string? name = data.GetType().FullName?.Replace("ViewModels", "Views.Pages").Replace("ViewModel", "View");
 
-        if (name == null) return new TextBlock() { Text = "View not found." };
+        if (name == null) return new TextBlock() { Text = $"View name not found: {name}" };
 
         var type = Type.GetType(name);
 
-        if (type == null) return new TextBlock() { Text = $"View not found: {name}" };
+        if (type == null) return new TextBlock() { Text = $"View type not found: {type}" };
 
         if (Activator.CreateInstance(type) is not Control control)
-            return new TextBlock() { Text = $"Control nto found: {type}" };
+            return new TextBlock() { Text = $"View not found: {name}" };
 
         // control.DataContext = data;
 
