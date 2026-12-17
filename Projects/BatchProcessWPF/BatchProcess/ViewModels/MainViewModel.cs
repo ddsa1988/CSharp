@@ -28,4 +28,14 @@ internal partial class MainViewModel : ViewModelBase {
     private void SidebarMenuResize() {
         IsSidebarMenuExpanded = !IsSidebarMenuExpanded;
     }
+
+    [RelayCommand]
+    private void GoToHomePage() {
+        CurrentPage = _homePage;
+    }
+
+    [RelayCommand]
+    private void GoToProcessPage() {
+        CurrentPage = _processPage;
+    }
 }

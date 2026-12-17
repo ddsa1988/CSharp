@@ -21,13 +21,13 @@
                     <Image Source="{Binding SidebarMenuImage}" Width="200"
                            PointerPressed="SidebarMenuImage_OnClick" />
 
-                    <Button Classes="sidebar-menu-button">
+                    <Button Classes="sidebar-menu-button" Command="{Binding GoToHomePageCommand}">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe2c2;" />
                             <Label Classes="sidebar-menu-content" Content="Home" />
                         </StackPanel>
                     </Button>
-                    <Button Classes="sidebar-menu-button">
+                    <Button Classes="sidebar-menu-button" Command="{Binding GoToProcessPageCommand}">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe346;" />
                             <Label Classes="sidebar-menu-content" Content="Process" />
