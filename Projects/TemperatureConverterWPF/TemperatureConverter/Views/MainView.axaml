@@ -2,11 +2,13 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:TemperatureConverter.ViewModels"
         mc:Ignorable="d" d:DesignWidth="300" d:DesignHeight="250"
         x:Class="TemperatureConverter.Views.MainView"
+        x:DataType="vm:MainViewModel"
         Title="TemperatureConverter" Width="300" Height="250">
 
-    <Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto" ColumnDefinitions="*,*" Classes="main-grid">
+    <Grid RowDefinitions="Auto, Auto, Auto, Auto" ColumnDefinitions="*,*" Classes="main-grid">
 
         <Image Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
                Source="{SvgImage  ../Assets/Images/avalonia-logo-light.svg}" Classes="main-image" />
@@ -14,12 +16,9 @@
         <TextBlock Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" Text="Temperature Converter" Classes="main-title" />
 
         <Label Grid.Row="2" Grid.Column="0" Content="Celsius" Classes="sub-title" />
-        <TextBox Grid.Row="2" Grid.Column="1" Classes="data-input" />
+        <TextBox Grid.Row="2" Grid.Column="1" Classes="data-input" Text="{Binding Celsius}" />
 
         <Label Grid.Row="3" Grid.Column="0" Content="Fahrenheit" Classes="sub-title" />
-        <TextBox Grid.Row="3" Grid.Column="1" Classes="data-output" />
-
-        <Button Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Content="Calculate" Classes="btn-calculate" />
-
+        <TextBox Grid.Row="3" Grid.Column="1" Classes="data-output" Text="{Binding Fahrenheit}" />
     </Grid>
 </Window>

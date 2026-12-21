@@ -17,7 +17,14 @@ internal partial class MainViewModel : ViewModelBase {
             $"avares://{nameof(HangmanGame)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg")
     };
 
-    [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
+    public bool IsHomeButtonActive => CurrentPage == _homePage;
+
+    public bool IsGameButtonActive => CurrentPage == _gamePage;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsHomeButtonActive))]
+    [NotifyPropertyChangedFor(nameof(IsGameButtonActive))]
+    public partial ViewModelBase? CurrentPage { get; private set; }
 
     public MainViewModel() {
         GoToHomePage();

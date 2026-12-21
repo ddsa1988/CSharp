@@ -14,13 +14,15 @@
                 <StackPanel Grid.Row="0" Name="SidebarMenu" Classes="sidebar-menu">
                     <Image Source="{Binding SidebarMenuImage}" Width="200" PointerPressed="SidebarMenuImage_OnClick" />
 
-                    <Button Classes="sidebar-menu-button" Command="{Binding GoToHomePageCommand}">
+                    <Button Classes="sidebar-menu-button" Classes.button-active="{Binding IsHomeButtonActive}"
+                            Command="{Binding GoToHomePageCommand}">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe2c2;" />
                             <Label Classes="sidebar-menu-content" Content="Home" />
                         </StackPanel>
                     </Button>
-                    <Button Classes="sidebar-menu-button" Command="{Binding GoToGamePageCommand}">
+                    <Button Classes="sidebar-menu-button" Classes.button-active="{Binding IsGameButtonActive}"
+                            Command="{Binding GoToGamePageCommand}">
                         <StackPanel Orientation="Horizontal">
                             <Label Classes="icon" Content="&#xe26e;" />
                             <Label Classes="sidebar-menu-content" Content="Game" />

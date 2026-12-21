@@ -48,12 +48,12 @@
         <!-- <Setter Property="CornerRadius" Value="15" /> -->
     </Style>
 
-    <Style Selector="Button.transparent">
+    <Style Selector="Button.transparent /template/ ContentPresenter">
         <Setter Property="Background" Value="Transparent" />
     </Style>
 
-    <Style Selector="Button.transparent /template/ ContentPresenter">
-        <Setter Property="Background" Value="Transparent" />
+    <Style Selector="Button.button-active /template/ ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource PrimaryActiveBackground}" />
     </Style>
 
     <Style Selector="Label.icon, Label.icon-only">

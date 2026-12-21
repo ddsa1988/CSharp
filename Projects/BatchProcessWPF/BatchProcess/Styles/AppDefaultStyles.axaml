@@ -48,10 +48,6 @@
         <!-- <Setter Property="CornerRadius" Value="15" /> -->
     </Style>
 
-    <Style Selector="Button.transparent">
-        <Setter Property="Background" Value="Transparent" />
-    </Style>
-
     <Style Selector="Button.transparent:pointerover /template/ ContentPresenter">
         <Setter Property="Background" Value="Transparent" />
     </Style>

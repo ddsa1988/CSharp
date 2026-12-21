@@ -5,7 +5,6 @@
         mc:Ignorable="d" d:DesignWidth="1024" d:DesignHeight="600"
         x:Class="BatchProcess.Views.MainView"
         xmlns:vm="clr-namespace:BatchProcess.ViewModels"
-        xmlns:view="clr-namespace:BatchProcess.Views.Pages"
         x:DataType="vm:MainViewModel"
         Title="BatchProcess" Width="1024" Height="600">
 
