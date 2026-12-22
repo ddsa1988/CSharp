@@ -48,7 +48,11 @@
         <!-- <Setter Property="CornerRadius" Value="15" /> -->
     </Style>
 
-    <Style Selector="Button.transparent:pointerover /template/ ContentPresenter">
+    <Style Selector="Button.sidebar-menu-button-active /template/ ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource PrimaryActiveBackground}" />
+    </Style>
+
+    <Style Selector="Button.transparent /template/ ContentPresenter">
         <Setter Property="Background" Value="Transparent" />
     </Style>
 

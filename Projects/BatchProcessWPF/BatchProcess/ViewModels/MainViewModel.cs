@@ -1,4 +1,6 @@
+using System;
 using Avalonia.Svg.Skia;
+using BatchProcess.Enums;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using SvgImage = Avalonia.Svg.Skia.SvgImage;
@@ -8,6 +10,12 @@ namespace BatchProcess.ViewModels;
 internal partial class MainViewModel : ViewModelBase {
     private readonly HomePageViewModel _homePage = new();
     private readonly ProcessPageViewModel _processPage = new();
+    private readonly ActionsPageViewModel _actionsPage = new();
+    private readonly MacrosPageViewModel _macrosPage = new();
+    private readonly ReportPageViewModel _reportPage = new();
+    private readonly HistoryPageViewModel _historyPage = new();
+    private readonly ConfigPageViewModel _configPage = new();
+
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
@@ -15,13 +23,15 @@ internal partial class MainViewModel : ViewModelBase {
 
     [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
 
+    [ObservableProperty] public partial PageNames SelectedPage { get; set; } = PageNames.Home;
+
     public SvgImage SidebarMenuImage => new SvgImage() {
         Source = SvgSource.Load(
             $"avares://{nameof(BatchProcess)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg"),
     };
 
     public MainViewModel() {
-        GoToHomePage();
+        GoToPage(PageNames.Home);
     }
 
     [RelayCommand]
@@ -30,12 +40,18 @@ internal partial class MainViewModel : ViewModelBase {
     }
 
     [RelayCommand]
-    private void GoToHomePage() {
-        CurrentPage = _homePage;
-    }
+    private void GoToPage(PageNames pageName) {
+        SelectedPage = pageName;
 
-    [RelayCommand]
-    private void GoToProcessPage() {
-        CurrentPage = _processPage;
+        CurrentPage = SelectedPage switch {
+            PageNames.Home => _homePage,
+            PageNames.Process => _processPage,
+            PageNames.Actions => _actionsPage,
+            PageNames.Macros => _macrosPage,
+            PageNames.Report => _reportPage,
+            PageNames.History => _historyPage,
+            PageNames.Configuration => _configPage,
+            _ => throw new ArgumentOutOfRangeException(nameof(pageName)),
+        };
     }
 }

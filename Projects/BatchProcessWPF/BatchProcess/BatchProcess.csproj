@@ -7,7 +7,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <Folder Include="Models\"/>
         <AvaloniaResource Include="Assets\**"/>
     </ItemGroup>
 
@@ -31,6 +30,26 @@
         </Compile>
         <Compile Update="Views\Pages\ProcessPageView.axaml.cs">
             <DependentUpon>ProcessPageView.axaml</DependentUpon>
+            <SubType>Code</SubType>
+        </Compile>
+        <Compile Update="Views\Pages\ActionsPageView.axaml.cs">
+            <DependentUpon>ActionsPageView.axaml</DependentUpon>
+            <SubType>Code</SubType>
+        </Compile>
+        <Compile Update="Views\Pages\ReportPageView.axaml.cs">
+            <DependentUpon>ReportPageView.axaml</DependentUpon>
+            <SubType>Code</SubType>
+        </Compile>
+        <Compile Update="Views\Pages\MacrosPageView.axaml.cs">
+            <DependentUpon>MacrosPageView.axaml</DependentUpon>
+            <SubType>Code</SubType>
+        </Compile>
+        <Compile Update="Views\Pages\HistoryPageView.axaml.cs">
+            <DependentUpon>HistoryPageView.axaml</DependentUpon>
+            <SubType>Code</SubType>
+        </Compile>
+        <Compile Update="Views\Pages\ConfigPageView.axaml.cs">
+            <DependentUpon>ConfigurationPageView.axaml</DependentUpon>
             <SubType>Code</SubType>
         </Compile>
     </ItemGroup>

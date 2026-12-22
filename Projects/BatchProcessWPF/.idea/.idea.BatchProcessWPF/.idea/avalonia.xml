@@ -10,8 +10,13 @@
         <entry key="BatchProcess/Views/HomeView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/MainView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/MainWindow.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/ActionsPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/ConfigurationPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/HistoryPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/Pages/HomePageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/MacrosPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/Pages/ProcessPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/ReportPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/ProcessPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
       </map>
     </option>
