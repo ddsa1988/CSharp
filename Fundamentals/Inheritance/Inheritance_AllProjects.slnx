@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="AbstractClasses/AbstractClasses.csproj" />
   <Project Path="BasicInheritance/BasicInheritance.csproj" />
   <Project Path="BasicPolymorphism/BasicPolymorphism.csproj" />
 </Solution>
