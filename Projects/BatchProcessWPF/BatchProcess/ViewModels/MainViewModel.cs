@@ -33,13 +33,13 @@ internal partial class MainViewModel : ViewModelBase {
             $"avares://{nameof(BatchProcess)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg"),
     };
 
-    public ObservableCollection<SidebarButton> SidebarButtons { get; } = [
-        new() { Title = "Home", Icon = "\ue2c2", Page = PageNames.Home },
-        new() { Title = "Process", Icon = "\ue346", Page = PageNames.Process },
-        new() { Title = "Actions", Icon = "\ue7f2", Page = PageNames.Actions },
-        new() { Title = "Macros", Icon = "\ue3ee", Page = PageNames.Macros },
-        new() { Title = "Report", Icon = "\ueb7a", Page = PageNames.Report },
-        new() { Title = "History", Icon = "\ue03a", Page = PageNames.History }
+    public IEnumerable<SidebarButton> SidebarButtons { get; } = [
+        new() { Title = "Home", Icon = "\ue2c2", Page = PageNames.Home, IsSelected = false },
+        new() { Title = "Process", Icon = "\ue346", Page = PageNames.Process, IsSelected = false },
+        new() { Title = "Actions", Icon = "\ue7f2", Page = PageNames.Actions, IsSelected = false },
+        new() { Title = "Macros", Icon = "\ue3ee", Page = PageNames.Macros, IsSelected = false },
+        new() { Title = "Report", Icon = "\ueb7a", Page = PageNames.Report, IsSelected = false },
+        new() { Title = "History", Icon = "\ue03a", Page = PageNames.History, IsSelected = false }
     ];
 
     public MainViewModel() {
@@ -65,5 +65,9 @@ internal partial class MainViewModel : ViewModelBase {
             PageNames.Configuration => _configPage,
             _ => throw new ArgumentOutOfRangeException(nameof(pageName)),
         };
+
+        foreach (SidebarButton button in SidebarButtons) {
+            button.IsSelected = button.Page == SelectedPage;
+        }
     }
 }
