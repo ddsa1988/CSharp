@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using Avalonia.Svg.Skia;
 using BatchProcess.Enums;
@@ -33,41 +34,12 @@ internal partial class MainViewModel : ViewModelBase {
     };
 
     public ObservableCollection<SidebarButton> SidebarButtons { get; } = [
-        new SidebarButton() {
-            Title = "Home",
-            Icon = "\ue2c2",
-            Page = PageNames.Home
-        },
-
-        new SidebarButton() {
-            Title = "Process",
-            Icon = "\ue346",
-            Page = PageNames.Process
-        },
-
-        new SidebarButton() {
-            Title = "Actions",
-            Icon = "\ue7f2",
-            Page = PageNames.Actions
-        },
-
-        new SidebarButton() {
-            Title = "Macros",
-            Icon = "\ue3ee",
-            Page = PageNames.Macros
-        },
-
-        new SidebarButton() {
-            Title = "Report",
-            Icon = "\ueb7a",
-            Page = PageNames.Report
-        },
-
-        new SidebarButton() {
-            Title = "History",
-            Icon = "\ue03a",
-            Page = PageNames.History
-        }
+        new() { Title = "Home", Icon = "\ue2c2", Page = PageNames.Home },
+        new() { Title = "Process", Icon = "\ue346", Page = PageNames.Process },
+        new() { Title = "Actions", Icon = "\ue7f2", Page = PageNames.Actions },
+        new() { Title = "Macros", Icon = "\ue3ee", Page = PageNames.Macros },
+        new() { Title = "Report", Icon = "\ueb7a", Page = PageNames.Report },
+        new() { Title = "History", Icon = "\ue03a", Page = PageNames.History }
     ];
 
     public MainViewModel() {
