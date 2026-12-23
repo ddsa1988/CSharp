@@ -1,6 +1,8 @@
 using System;
+using System.Collections.ObjectModel;
 using Avalonia.Svg.Skia;
 using BatchProcess.Enums;
+using BatchProcess.Models;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using SvgImage = Avalonia.Svg.Skia.SvgImage;
@@ -29,6 +31,44 @@ internal partial class MainViewModel : ViewModelBase {
         Source = SvgSource.Load(
             $"avares://{nameof(BatchProcess)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg"),
     };
+
+    public ObservableCollection<SidebarButton> SidebarButtons { get; } = [
+        new SidebarButton() {
+            Title = "Home",
+            Icon = "\ue2c2",
+            Page = PageNames.Home
+        },
+
+        new SidebarButton() {
+            Title = "Process",
+            Icon = "\ue346",
+            Page = PageNames.Process
+        },
+
+        new SidebarButton() {
+            Title = "Actions",
+            Icon = "\ue7f2",
+            Page = PageNames.Actions
+        },
+
+        new SidebarButton() {
+            Title = "Macros",
+            Icon = "\ue3ee",
+            Page = PageNames.Macros
+        },
+
+        new SidebarButton() {
+            Title = "Report",
+            Icon = "\ueb7a",
+            Page = PageNames.Report
+        },
+
+        new SidebarButton() {
+            Title = "History",
+            Icon = "\ue03a",
+            Page = PageNames.History
+        }
+    ];
 
     public MainViewModel() {
         GoToPage(PageNames.Home);

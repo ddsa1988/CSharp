@@ -21,54 +21,69 @@
                     <Image Source="{Binding SidebarMenuImage}" Width="200"
                            PointerPressed="SidebarMenuImage_OnClick" />
 
-                    <Button Classes="sidebar-menu-button"
-                            Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Home}}"
-                            Command="{Binding GoToPageCommand}" CommandParameter="{ x:Static enums:PageNames.Home}">
-                        <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xe2c2;" />
-                            <Label Classes="sidebar-menu-content" Content="Home" />
-                        </StackPanel>
-                    </Button>
-                    <Button Classes="sidebar-menu-button"
-                            Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Process}}"
-                            Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Process}">
-                        <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xe346;" />
-                            <Label Classes="sidebar-menu-content" Content="Process" />
-                        </StackPanel>
-                    </Button>
-                    <Button Classes="sidebar-menu-button"
-                            Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Actions}}"
-                            Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Actions}">
-                        <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xe7f2;" />
-                            <Label Classes="sidebar-menu-content" Content="Actions" />
-                        </StackPanel>
-                    </Button>
-                    <Button Classes="sidebar-menu-button"
-                            Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Macros}}"
-                            Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Macros}">
-                        <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xe3ee;" />
-                            <Label Classes="sidebar-menu-content" Content="Macros" />
-                        </StackPanel>
-                    </Button>
-                    <Button Classes="sidebar-menu-button"
-                            Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Report}}"
-                            Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Report}">
-                        <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xeb7a;" />
-                            <Label Classes="sidebar-menu-content" Content="Report" />
-                        </StackPanel>
-                    </Button>
-                    <Button Classes="sidebar-menu-button"
-                            Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.History}}"
-                            Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.History}">
-                        <StackPanel Orientation="Horizontal">
-                            <Label Classes="icon" Content="&#xe03a;" />
-                            <Label Classes="sidebar-menu-content" Content="History" />
-                        </StackPanel>
-                    </Button>
+                    <ItemsControl ItemsSource="{Binding SidebarButtons}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Classes="sidebar-menu-button"
+                                        Command="{Binding $parent[Window].((vm:MainViewModel)DataContext)?.GoToPageCommand}"
+                                        CommandParameter="{Binding Page}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Label Classes="icon" Content="{Binding Icon}" />
+                                        <Label Classes="sidebar-menu-content" Content="{Binding Title}" />
+                                    </StackPanel>
+                                </Button>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+
+                    <!-- <Button Classes="sidebar-menu-button" -->
+                    <!--         Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Home}}" -->
+                    <!--         Command="{Binding GoToPageCommand}" CommandParameter="{ x:Static enums:PageNames.Home}"> -->
+                    <!--     <StackPanel Orientation="Horizontal"> -->
+                    <!--         <Label Classes="icon" Content="&#xe2c2;" /> -->
+                    <!--         <Label Classes="sidebar-menu-content" Content="Home" /> -->
+                    <!--     </StackPanel> -->
+                    <!-- </Button> -->
+                    <!-- <Button Classes="sidebar-menu-button" -->
+                    <!--         Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Process}}" -->
+                    <!--         Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Process}"> -->
+                    <!--     <StackPanel Orientation="Horizontal"> -->
+                    <!--         <Label Classes="icon" Content="&#xe346;" /> -->
+                    <!--         <Label Classes="sidebar-menu-content" Content="Process" /> -->
+                    <!--     </StackPanel> -->
+                    <!-- </Button> -->
+                    <!-- <Button Classes="sidebar-menu-button" -->
+                    <!--         Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Actions}}" -->
+                    <!--         Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Actions}"> -->
+                    <!--     <StackPanel Orientation="Horizontal"> -->
+                    <!--         <Label Classes="icon" Content="&#xe7f2;" /> -->
+                    <!--         <Label Classes="sidebar-menu-content" Content="Actions" /> -->
+                    <!--     </StackPanel> -->
+                    <!-- </Button> -->
+                    <!-- <Button Classes="sidebar-menu-button" -->
+                    <!--         Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Macros}}" -->
+                    <!--         Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Macros}"> -->
+                    <!--     <StackPanel Orientation="Horizontal"> -->
+                    <!--         <Label Classes="icon" Content="&#xe3ee;" /> -->
+                    <!--         <Label Classes="sidebar-menu-content" Content="Macros" /> -->
+                    <!--     </StackPanel> -->
+                    <!-- </Button> -->
+                    <!-- <Button Classes="sidebar-menu-button" -->
+                    <!--         Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.Report}}" -->
+                    <!--         Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.Report}"> -->
+                    <!--     <StackPanel Orientation="Horizontal"> -->
+                    <!--         <Label Classes="icon" Content="&#xeb7a;" /> -->
+                    <!--         <Label Classes="sidebar-menu-content" Content="Report" /> -->
+                    <!--     </StackPanel> -->
+                    <!-- </Button> -->
+                    <!-- <Button Classes="sidebar-menu-button" -->
+                    <!--         Classes.sidebar-menu-button-active="{Binding SelectedPage, Converter={StaticResource EqualityConverter}, ConverterParameter={x:Static enums:PageNames.History}}" -->
+                    <!--         Command="{Binding GoToPageCommand}" CommandParameter="{x:Static enums:PageNames.History}"> -->
+                    <!--     <StackPanel Orientation="Horizontal"> -->
+                    <!--         <Label Classes="icon" Content="&#xe03a;" /> -->
+                    <!--         <Label Classes="sidebar-menu-content" Content="History" /> -->
+                    <!--     </StackPanel> -->
+                    <!-- </Button> -->
                 </StackPanel>
 
                 <Button Grid.Row="1" Classes="transparent"
