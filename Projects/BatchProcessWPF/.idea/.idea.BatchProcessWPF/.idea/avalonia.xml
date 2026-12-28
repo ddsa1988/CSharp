@@ -17,6 +17,7 @@
         <entry key="BatchProcess/Views/Pages/MacrosPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/Pages/ProcessPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/Pages/ReportPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
+        <entry key="BatchProcess/Views/Pages/SettingsPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
         <entry key="BatchProcess/Views/ProcessPageView.axaml" value="BatchProcess/BatchProcess.csproj" />
       </map>
     </option>

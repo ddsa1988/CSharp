@@ -7,5 +7,5 @@ internal enum PageNames {
     Macros,
     Report,
     History,
-    Configuration,
+    Settings,
 }

@@ -32,7 +32,7 @@
             <DependentUpon>MainWindow.axaml</DependentUpon>
             <SubType>Code</SubType>
         </Compile>
-        <Compile Update="Views\Pages\ConfigPageView.axaml.cs">
+        <Compile Update="Views\Pages\SettingsPageView.axaml.cs">
             <DependentUpon>ConfigPageView.axaml</DependentUpon>
             <SubType>Code</SubType>
         </Compile>

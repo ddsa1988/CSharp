@@ -11,15 +11,14 @@ namespace HangmanGame.ViewModels;
 internal partial class MainViewModel : ViewModelBase {
     private readonly HomePageViewModel _homePage = new();
     private readonly GamePageViewModel _gamePage = new();
-    private readonly ConfigPageViewModel _configPage = new();
+    private readonly SettingsPageViewModel _settingsPage = new();
+    private PageNames _selectedPage;
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
     [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
-
-    public PageNames SelectedPage { get; private set; }
 
     public SvgImage SidebarMenuImage => new() {
         Source = SvgSource.Load(
@@ -42,17 +41,17 @@ internal partial class MainViewModel : ViewModelBase {
 
     [RelayCommand]
     private void GoToPage(PageNames pageName) {
-        SelectedPage = pageName;
+        _selectedPage = pageName;
 
-        CurrentPage = SelectedPage switch {
+        CurrentPage = _selectedPage switch {
             PageNames.Home => _homePage,
             PageNames.Game => _gamePage,
-            PageNames.Configuration => _configPage,
+            PageNames.Settings => _settingsPage,
             _ => throw new ArgumentOutOfRangeException(nameof(pageName))
         };
 
         foreach (SidebarButton button in SidebarButtons) {
-            button.IsSelected = button.Page == SelectedPage;
+            button.IsSelected = button.Page == _selectedPage;
         }
     }
 }

@@ -12,6 +12,7 @@
         <entry key="HangmanGame/Views/Pages/ConfigPageView.axaml" value="HangmanGame/HangmanGame.csproj" />
         <entry key="HangmanGame/Views/Pages/GamePageView.axaml" value="HangmanGame/HangmanGame.csproj" />
         <entry key="HangmanGame/Views/Pages/HomePageView.axaml" value="HangmanGame/HangmanGame.csproj" />
+        <entry key="HangmanGame/Views/Pages/SettingsPageView.axaml" value="HangmanGame/HangmanGame.csproj" />
       </map>
     </option>
   </component>

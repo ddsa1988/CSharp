@@ -20,8 +20,6 @@ internal class ViewLocator : IDataTemplate {
         if (Activator.CreateInstance(type) is not Control control)
             return new TextBlock() { Text = $"View not found: {name}" };
 
-        // control.DataContext = data;
-
         return control;
     }
 
