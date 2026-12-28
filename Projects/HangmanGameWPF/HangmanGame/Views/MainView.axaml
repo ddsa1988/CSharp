@@ -9,6 +9,11 @@
         x:DataType="vm:MainViewModel"
         Title="HangmanGame" Width="1024" Height="600">
 
+    <!-- This only sets the DataContext for the previewer in an IDE -->
+    <Design.DataContext>
+        <vm:MainViewModel />
+    </Design.DataContext>
+
     <Grid ColumnDefinitions="Auto, *" Background="{DynamicResource PrimaryBackground}" ShowGridLines="True">
         <Border Grid.Column="0" Background="{DynamicResource PrimaryBackgroundGradient}" Padding="20">
             <Grid RowDefinitions="*, Auto" ShowGridLines="True">
