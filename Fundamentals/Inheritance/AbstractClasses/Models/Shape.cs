@@ -7,7 +7,5 @@ internal abstract class Shape {
         PetName = name;
     }
 
-    public void Draw() {
-        Console.WriteLine($"Inside Shape.{nameof(Draw)}");
-    }
+    public abstract void Draw();
 }
