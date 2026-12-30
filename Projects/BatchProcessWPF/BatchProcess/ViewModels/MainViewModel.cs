@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using Avalonia.Svg.Skia;
 using BatchProcess.Enums;

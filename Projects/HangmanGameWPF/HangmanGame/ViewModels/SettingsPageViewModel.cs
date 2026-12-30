@@ -1,3 +1,9 @@
-﻿namespace HangmanGame.ViewModels;
+﻿using HangmanGame.Enums;
 
-internal class SettingsPageViewModel : ViewModelBase { }
+namespace HangmanGame.ViewModels;
+
+internal class SettingsPageViewModel : PageViewModel {
+    public SettingsPageViewModel() {
+        PageName = PageNames.Settings;
+    }
+}

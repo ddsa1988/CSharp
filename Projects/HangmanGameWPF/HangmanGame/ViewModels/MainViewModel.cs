@@ -1,24 +1,21 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using Avalonia.Svg.Skia;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using HangmanGame.Enums;
+using HangmanGame.Factories;
 using HangmanGame.Models;
 
 namespace HangmanGame.ViewModels;
 
 internal partial class MainViewModel : ViewModelBase {
-    private readonly HomePageViewModel _homePage = new();
-    private readonly GamePageViewModel _gamePage = new();
-    private readonly SettingsPageViewModel _settingsPage = new();
-    private PageNames _selectedPage;
+    private readonly PageFactory _pageFactory = new();
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
-    [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
+    [ObservableProperty] public partial PageViewModel CurrentPage { get; private set; }
 
     public SvgImage SidebarMenuImage => new() {
         Source = SvgSource.Load(
@@ -41,17 +38,10 @@ internal partial class MainViewModel : ViewModelBase {
 
     [RelayCommand]
     private void GoToPage(PageNames pageName) {
-        _selectedPage = pageName;
-
-        CurrentPage = _selectedPage switch {
-            PageNames.Home => _homePage,
-            PageNames.Game => _gamePage,
-            PageNames.Settings => _settingsPage,
-            _ => throw new ArgumentOutOfRangeException(nameof(pageName))
-        };
+        CurrentPage = _pageFactory.GetPageViewModel(pageName);
 
         foreach (SidebarButton button in SidebarButtons) {
-            button.IsSelected = button.Page == _selectedPage;
+            button.IsSelected = button.Page == CurrentPage.PageName;
         }
     }
 }
