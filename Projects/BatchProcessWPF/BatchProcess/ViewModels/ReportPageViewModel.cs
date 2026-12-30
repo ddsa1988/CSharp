@@ -1,3 +1,9 @@
+using BatchProcess.Enums;
+
 namespace BatchProcess.ViewModels;
 
-internal class ReportPageViewModel : ViewModelBase { }
+internal class ReportPageViewModel : PageViewModel {
+    public ReportPageViewModel() {
+        PageName = PageNames.Report;
+    }
+}

@@ -1,3 +1,9 @@
+using BatchProcess.Enums;
+
 namespace BatchProcess.ViewModels;
 
-internal class MacrosPageViewModel : ViewModelBase { }
+internal class MacrosPageViewModel : PageViewModel {
+    public MacrosPageViewModel() {
+        PageName = PageNames.Macros;
+    }
+}

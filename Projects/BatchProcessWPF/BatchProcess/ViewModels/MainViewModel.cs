@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using Avalonia.Svg.Skia;
 using BatchProcess.Enums;
+using BatchProcess.Factories;
 using BatchProcess.Models;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
@@ -10,20 +11,13 @@ using SvgImage = Avalonia.Svg.Skia.SvgImage;
 namespace BatchProcess.ViewModels;
 
 internal partial class MainViewModel : ViewModelBase {
-    private readonly HomePageViewModel _homePage = new();
-    private readonly ProcessPageViewModel _processPage = new();
-    private readonly ActionsPageViewModel _actionsPage = new();
-    private readonly MacrosPageViewModel _macrosPage = new();
-    private readonly ReportPageViewModel _reportPage = new();
-    private readonly HistoryPageViewModel _historyPage = new();
-    private readonly SettingsPageViewModel _settingsPage = new();
-    private PageNames _selectedPage;
+    private readonly PageFactory _pageFactory = new();
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
-    [ObservableProperty] public partial ViewModelBase? CurrentPage { get; private set; }
+    [ObservableProperty] public partial PageViewModel CurrentPage { get; private set; }
 
     public SvgImage SidebarMenuImage => new() {
         Source = SvgSource.Load(
@@ -50,21 +44,10 @@ internal partial class MainViewModel : ViewModelBase {
 
     [RelayCommand]
     private void GoToPage(PageNames pageName) {
-        _selectedPage = pageName;
-
-        CurrentPage = _selectedPage switch {
-            PageNames.Home => _homePage,
-            PageNames.Process => _processPage,
-            PageNames.Actions => _actionsPage,
-            PageNames.Macros => _macrosPage,
-            PageNames.Report => _reportPage,
-            PageNames.History => _historyPage,
-            PageNames.Settings => _settingsPage,
-            _ => throw new ArgumentOutOfRangeException(nameof(pageName)),
-        };
+        CurrentPage = _pageFactory.GetPageViewModel(pageName);
 
         foreach (SidebarButton button in SidebarButtons) {
-            button.IsSelected = button.Page == _selectedPage;
+            button.IsSelected = button.Page == CurrentPage.PageName;
         }
     }
 }
