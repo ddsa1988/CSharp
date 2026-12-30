@@ -15,17 +15,14 @@ internal partial class MainViewModel : ViewModelBase {
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
-    [ObservableProperty] public partial PageViewModel CurrentPage { get; private set; }
+    [ObservableProperty] public partial PageViewModel? CurrentPage { get; private set; }
 
     public SvgImage SidebarMenuImage => new() {
         Source = SvgSource.Load(
             $"avares://{nameof(HangmanGame)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg")
     };
 
-    public IEnumerable<SidebarButton> SidebarButtons { get; } = [
-        new() { Title = nameof(PageNames.Home), Icon = "\ue2c2", Page = PageNames.Home, IsSelected = false },
-        new() { Title = nameof(PageNames.Game), Icon = "\ue26e", Page = PageNames.Game, IsSelected = false },
-    ];
+    public IEnumerable<SidebarButton> SidebarButtons { get; } = ButtonFactory.GetSidebarButtons();
 
     public MainViewModel() {
         GoToPage(PageNames.Home);

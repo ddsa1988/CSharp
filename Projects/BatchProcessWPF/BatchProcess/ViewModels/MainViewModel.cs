@@ -16,21 +16,14 @@ internal partial class MainViewModel : ViewModelBase {
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
     public partial bool IsSidebarMenuExpanded { get; private set; } = true;
 
-    [ObservableProperty] public partial PageViewModel CurrentPage { get; private set; }
+    [ObservableProperty] public partial PageViewModel? CurrentPage { get; private set; }
 
     public SvgImage SidebarMenuImage => new() {
         Source = SvgSource.Load(
             $"avares://{nameof(BatchProcess)}/Assets/Images/{(IsSidebarMenuExpanded ? "logo" : "icon")}.svg"),
     };
 
-    public IEnumerable<SidebarButton> SidebarButtons { get; } = [
-        new() { Title = nameof(PageNames.Home), Icon = "\ue2c2", Page = PageNames.Home, IsSelected = false },
-        new() { Title = nameof(PageNames.Process), Icon = "\ue346", Page = PageNames.Process, IsSelected = false },
-        new() { Title = nameof(PageNames.Actions), Icon = "\ue7f2", Page = PageNames.Actions, IsSelected = false },
-        new() { Title = nameof(PageNames.Macros), Icon = "\ue3ee", Page = PageNames.Macros, IsSelected = false },
-        new() { Title = nameof(PageNames.Report), Icon = "\ueb7a", Page = PageNames.Report, IsSelected = false },
-        new() { Title = nameof(PageNames.History), Icon = "\ue03a", Page = PageNames.History, IsSelected = false }
-    ];
+    public IEnumerable<SidebarButton> SidebarButtons { get; } = ButtonFactory.GetSidebarButtons();
 
     public MainViewModel() {
         GoToPage(PageNames.Home);
