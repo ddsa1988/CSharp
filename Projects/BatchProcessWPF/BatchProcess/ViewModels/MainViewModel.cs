@@ -10,7 +10,7 @@ using SvgImage = Avalonia.Svg.Skia.SvgImage;
 namespace BatchProcess.ViewModels;
 
 internal partial class MainViewModel : ViewModelBase {
-    private readonly PageFactory _pageFactory = new();
+    private readonly PageFactory _pageFactory;
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(SidebarMenuImage))]
@@ -25,7 +25,9 @@ internal partial class MainViewModel : ViewModelBase {
 
     public IEnumerable<SidebarButton> SidebarButtons { get; } = ButtonFactory.GetSidebarButtons();
 
-    public MainViewModel() {
+    public MainViewModel(PageFactory pageFactory) {
+        _pageFactory = pageFactory;
+
         GoToPage(PageNames.Home);
     }
 
